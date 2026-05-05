@@ -1,4 +1,4 @@
-# 🇱🇰 සිංහල AI Chatbot — Offline
+# විමසුම AI — Offline
 
 A fully offline Sinhala chatbot powered by OLLAMA + Streamlit.
 
